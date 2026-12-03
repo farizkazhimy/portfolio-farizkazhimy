@@ -292,6 +292,15 @@ h3 { font-size: 1.15rem; font-weight: 650; }
   background: rgba(31,79,216,.09); color: var(--accent); border: 1px solid rgba(31,79,216,.22);
 }
 .tag--accent { background: var(--accent-tint); color: var(--accent); border-color: var(--accent-line); }
+/* featured project as a short case study: team composition + challenge / outcome */
+.project .case__label { font-size: .72rem; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; color: var(--highlight-text); margin-bottom: 10px; }
+.case__team { padding-top: 6px; }
+.case__team ul { display: grid; grid-template-columns: repeat(6, 1fr); gap: 10px; }
+.case__team li { display: flex; flex-direction: column; gap: 2px; padding: 12px 14px; border-radius: var(--radius-sm); background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08); font-size: .8rem; color: var(--muted); line-height: 1.3; }
+.case__team strong { font-family: var(--font-head); font-size: 1.5rem; font-weight: 700; color: var(--text); line-height: 1.1; }
+.case__story { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.case__story > div { padding: 18px 20px; border-radius: var(--radius-sm); background: rgba(255,255,255,.04); border: 1px solid rgba(255,255,255,.08); }
+.project--featured .case__story p:not(.case__label) { font-size: .95rem; line-height: 1.6; max-width: none; }
 .tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 6px; }
 .tags li { font-size: .75rem; color: var(--text-soft); padding: 4px 10px; border-radius: 8px; background: rgba(255,255,255,.65); border: 1px solid var(--line); }
 
@@ -443,6 +452,8 @@ h3 { font-size: 1.15rem; font-weight: 650; }
   .nav__cta-mobile:hover { background: var(--accent) !important; }
 
   .projects { grid-template-columns: 1fr; }
+  .case__team ul { grid-template-columns: repeat(3, 1fr); }
+  .case__story { grid-template-columns: 1fr; }
   .cert { flex-direction: column; }
 }
 @media (max-width: 560px) {
